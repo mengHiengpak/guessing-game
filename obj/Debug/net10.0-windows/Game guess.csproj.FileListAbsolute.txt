@@ -1,0 +1,17 @@
+C:\Users\Hieng\source\repos\Game guess\Game guess\bin\Debug\net10.0-windows\Game guess.exe
+C:\Users\Hieng\source\repos\Game guess\Game guess\bin\Debug\net10.0-windows\Game guess.deps.json
+C:\Users\Hieng\source\repos\Game guess\Game guess\bin\Debug\net10.0-windows\Game guess.runtimeconfig.json
+C:\Users\Hieng\source\repos\Game guess\Game guess\bin\Debug\net10.0-windows\Game guess.dll
+C:\Users\Hieng\source\repos\Game guess\Game guess\bin\Debug\net10.0-windows\Game guess.pdb
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game_guess.Form1.resources
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game_guess.Properties.Resources.resources
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game guess.csproj.GenerateResource.cache
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game guess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game guess.AssemblyInfoInputs.cache
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game guess.AssemblyInfo.cs
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game guess.csproj.CoreCompileInputs.cache
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game guess.dll
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\refint\Game guess.dll
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game guess.pdb
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\Game guess.genruntimeconfig.cache
+C:\Users\Hieng\source\repos\Game guess\Game guess\obj\Debug\net10.0-windows\ref\Game guess.dll
